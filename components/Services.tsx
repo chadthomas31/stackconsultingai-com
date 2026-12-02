@@ -11,7 +11,7 @@ const services = [
   {
     icon: PhoneCall,
     title: "AI Receptionist & Answering Service",
-    description: "An AI receptionist that answers every call, books the appointment, and texts you the details. Hear the trade demos before you buy.",
+    description: "An AI receptionist that answers every call, books the appointment, and texts you the details. Call (949) 749-0001 to hear ours.",
     href: "/services/ai-receptionist-orange-county",
   },
   {

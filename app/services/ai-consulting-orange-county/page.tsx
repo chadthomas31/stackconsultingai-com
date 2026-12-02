@@ -97,7 +97,7 @@ const whatWeBuild = [
     icon: PhoneCall,
     title: "AI receptionist and answering service",
     description:
-      "Answers every call, books the appointment and texts you the details. Built per trade, with demos you can hear first.",
+      "Answers every call, books the appointment and texts you the details. Call (949) 749-0001 to hear the one that answers our own line.",
     href: "/services/ai-receptionist-orange-county",
   },
   {

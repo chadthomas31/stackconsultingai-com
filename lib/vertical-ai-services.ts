@@ -8,6 +8,11 @@ export const verticalAiServices = {
     title: "An AI receptionist that answers every call for your Orange County business.",
     description:
       "An AI receptionist and answering service for Orange County businesses. It answers every call 24/7, books the appointment, and texts you the details.",
+    demoLine: {
+      display: "(949) 749-0001",
+      tel: "+19497490001",
+      note: "Our own business line is answered by the same AI receptionist we build for clients. Call it and try to book a meeting.",
+    },
     trades: [
       {
         title: "HVAC",
@@ -102,7 +107,7 @@ export const verticalAiServices = {
       },
       {
         q: "Can I hear it before I buy?",
-        a: "Yes. Our demos page has working call flows for HVAC, plumbing, auto repair and medspas. Pick your trade and hear how it handles a real caller.",
+        a: "Yes. Call (949) 749-0001, our own line, which the same AI receptionist answers. The demos page has call flows for HVAC, plumbing, auto repair and medspas.",
       },
       {
         q: "Is it legal for an AI to answer and record calls in California?",
