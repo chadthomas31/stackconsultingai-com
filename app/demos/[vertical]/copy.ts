@@ -34,7 +34,7 @@ export const COPY: Record<Vertical, VerticalCopy> = {
       "Books the next open slot — and when the first slot's taken, intelligently offers the one after",
     ],
     whyItMatters:
-      "Every missed call in summer is roughly $400 of lost revenue. A $499/mo agent pays for itself in two avoided missed calls. The rest is upside.",
+      "Every missed call in summer is roughly $400 of lost revenue. Plans start at $149 a month for after-hours answering and run to $499 for every call. One avoided missed call covers the entry plan.",
     bookingScript:
       'Try saying: "My AC stopped cooling this morning, I\'m in 92675, it\'s a 12-year-old Trane, can someone come today?"',
     cta: "Book a fit call",
@@ -55,7 +55,7 @@ export const COPY: Record<Vertical, VerticalCopy> = {
       "Routes sewage backups and commercial water outages as top-priority callbacks",
     ],
     whyItMatters:
-      "Plumbing emergencies are 2am decisions. Whoever answers wins. A $499/mo agent that picks up every after-hours call pays for itself in one emergency callout.",
+      "Plumbing emergencies are 2am decisions. Whoever answers wins. After-hours answering starts at $149 a month and pays for itself in one emergency callout.",
     bookingScript:
       'Try saying: "My kitchen sink is leaking under the cabinet, water everywhere, I\'m in 92692, can someone come tonight?"',
     cta: "Book a fit call",
@@ -97,7 +97,7 @@ export const COPY: Record<Vertical, VerticalCopy> = {
       "Flags post-treatment concerns as immediate provider callbacks, not new appointments",
     ],
     whyItMatters:
-      "Medspa front desks lose leads to voicemail every time the phone rings during a treatment. A $499/mo agent that picks up every call — discreetly — protects the patient experience AND the booking funnel.",
+      "Medspa front desks lose leads to voicemail every time the phone rings during a treatment. An agent that picks up every call — discreetly — protects the patient experience AND the booking funnel. Plans run from $149 to $499 a month.",
     bookingScript:
       'Try saying: "I\'m a new client interested in Botox, I\'d love to book a consultation, can I come in this week?"',
     cta: "Book a fit call",

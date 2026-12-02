@@ -71,6 +71,18 @@ const tools = [
     cta: "Run Audit"
   },
   {
+    id: "missed-call-calculator",
+    icon: TrendingUp,
+    title: "Missed-Call Calculator",
+    description: "Enter the calls that go to voicemail each week and what a normal job is worth. See what that costs per week, month and year.",
+    badge: "New",
+    badgeColor: "bg-primary text-primary-foreground",
+    stats: "~1 minute",
+    href: "/tools/missed-call-calculator",
+    active: true,
+    cta: "Do the math"
+  },
+  {
     id: "roi-calculator",
     icon: TrendingUp,
     title: "ROI Calculator",
