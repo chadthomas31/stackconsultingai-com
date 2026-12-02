@@ -251,12 +251,12 @@ export default function GeminiQuotaPage() {
               >
                 aistudio.google.com/app/apikey
               </a>{" "}
-              in an incognito window as <code>chad.mccluskey@gmail.com</code>
+              in an incognito window, signed in to your first Google account
             </li>
             <li>Copy an API key, paste it above, click Check</li>
             <li>
-              Close incognito. Open a fresh incognito as{" "}
-              <code>admin@2105.io</code>. Repeat.
+              Close incognito. Open a fresh incognito window, signed in to your
+              second Google account. Repeat.
             </li>
             <li>
               Whichever account reports the faster/cleaner response (and
