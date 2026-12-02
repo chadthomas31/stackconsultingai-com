@@ -6,8 +6,7 @@ import { Phone, MessageSquare, Calendar, Mail, X, ChevronDown } from "lucide-rea
 const PHONE = "+19497490001";
 const PHONE_DISPLAY = "(949) 749-0001";
 const EMAIL = "chad@stackconsultingai.com";
-const BOOK_30 = "https://book.stackconsultingai.com/chad/30min";
-const BOOK_15 = "https://book.stackconsultingai.com/chad/15min";
+const BOOK_30 = "https://calendar.app.google/ETg6rLgxWWS855y9A";
 
 export type CallOptionsVariant = "primary" | "ghost" | "navy";
 
@@ -137,22 +136,6 @@ export default function CallOptions({
             </div>
           </a>
 
-          <a
-            role="menuitem"
-            href={BOOK_15}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => setOpen(false)}
-            className="flex items-center gap-3 px-4 py-3 hover:bg-soft border-b border-border transition-colors"
-          >
-            <Calendar className="w-5 h-5 text-brand shrink-0" />
-            <div className="flex-1 min-w-0">
-              <p className="font-semibold text-navy-900">Quick 15-min intro</p>
-              <p className="text-xs text-navy-700/60">
-                Short slot if you just want to size us up
-              </p>
-            </div>
-          </a>
 
           <a
             role="menuitem"
