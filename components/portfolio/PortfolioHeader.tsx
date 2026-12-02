@@ -45,7 +45,7 @@ export default function PortfolioHeader() {
             <Github aria-hidden="true" className="w-4 h-4" />
           </a>
           <a
-            href="mailto:chad.mccluskey@gmail.com"
+            href="mailto:chad@stackconsultingai.com"
             aria-label="Email"
             className="p-2 rounded-md text-navy-900 hover:bg-soft transition-colors"
           >

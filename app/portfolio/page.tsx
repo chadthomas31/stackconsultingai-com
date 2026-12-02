@@ -84,11 +84,11 @@ export default function PortfolioPage() {
                   LinkedIn
                 </a>
                 <a
-                  href="mailto:chad.mccluskey@gmail.com"
+                  href="mailto:chad@stackconsultingai.com"
                   className="btn-ghost inline-flex items-center gap-2 text-sm"
                 >
                   <Mail aria-hidden="true" className="w-4 h-4" />
-                  chad.mccluskey@gmail.com
+                  chad@stackconsultingai.com
                 </a>
               </div>
             </div>
@@ -597,11 +597,11 @@ ws.on("error", (err) => {
                 </div>
                 <div className="space-y-3">
                   <a
-                    href="mailto:chad.mccluskey@gmail.com"
+                    href="mailto:chad@stackconsultingai.com"
                     className="flex items-center gap-3 text-sm text-navy-900 hover:text-brand-hover transition-colors"
                   >
                     <Mail aria-hidden="true" className="w-4 h-4" />
-                    chad.mccluskey@gmail.com
+                    chad@stackconsultingai.com
                   </a>
                   <a
                     href="https://github.com/chadthomas31"

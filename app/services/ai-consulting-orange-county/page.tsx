@@ -7,10 +7,6 @@ import {
   Bot,
   Workflow,
   FileText,
-  Users,
-  Plug,
-  CheckCircle2,
-  XCircle,
   Search,
   ClipboardList,
   Hammer,
@@ -21,8 +17,7 @@ import {
 import CallOptions from "@/components/CallOptions";
 
 export const metadata: Metadata = {
-  title:
-    "AI Consulting Orange County | Stack Consulting AI",
+  title: "AI Consulting in Orange County | Stack Consulting AI",
   description:
     "Founder-led AI consulting in Orange County. We build voice agents, chatbots, and automations for SoCal small businesses. Real OC team, no offshore handoffs. Free assessment.",
   keywords: [
@@ -65,65 +60,66 @@ const ocCities = [
   "Huntington Beach",
 ];
 
-const whatWeBuild = [
+const cityPages = [
   {
-    icon: PhoneCall,
-    title: "AI Voice Agents",
-    description:
-      "FreeSWITCH + OpenAI Realtime voice agents that answer your phone, qualify leads, and book appointments 24/7. Same stack live on our hero — call it yourself.",
+    name: "Irvine",
+    href: "/services/ai-consulting-irvine",
+    note: "About 25 minutes from us. Professional offices around Spectrum and Quail Hill, and medical practices near UCI.",
   },
   {
-    icon: Bot,
-    title: "AI Chatbots & Assistants",
-    description:
-      "Custom chat widgets and Slack/Teams bots backed by Claude or GPT, grounded in your data so they actually answer real customer questions, not generic LLM filler.",
+    name: "Newport Beach",
+    href: "/services/ai-consulting-newport-beach",
+    note: "About 30 minutes away. We meet at Fashion Island, in Corona del Mar, or at your office.",
   },
   {
-    icon: Workflow,
-    title: "Workflow Automation",
-    description:
-      "n8n, Make, and custom Node services that connect your CRM, calendar, email, and accounting so manual handoffs disappear. Most automations pay for themselves in weeks.",
+    name: "Costa Mesa",
+    href: "/services/ai-consulting-costa-mesa",
+    note: "About 35 minutes away. Restaurants, retail and design studios around SOCO and The LAB.",
   },
   {
-    icon: FileText,
-    title: "Document & Proposal Automation",
-    description:
-      "Generate proposals, contracts, invoices, and reports from your live data. Pull from Stripe, QuickBooks, Supabase, or Airtable. No more copy-paste.",
+    name: "Mission Viejo",
+    href: "/services/ai-consulting-mission-viejo",
+    note: "About 15 minutes away. Offices and service businesses along Crown Valley.",
   },
   {
-    icon: Users,
-    title: "CRM & Lead Routing",
-    description:
-      "Set up Supabase, GoHighLevel, or HubSpot the right way. Auto-route leads, log every call, score by intent. Your team works the right deals first.",
-  },
-  {
-    icon: Plug,
-    title: "Custom Integrations",
-    description:
-      "REST APIs, webhooks, and Zapier-shaped tools we write when no off-the-shelf integration exists. We've connected everything from Twilio to FreeSWITCH to ElevenLabs.",
+    name: "San Clemente",
+    href: "/services/ai-consulting-san-clemente",
+    note: "Our home base. Coffee at Bear Coast or HJ Patty's to talk through a project.",
   },
 ];
 
-const usVsThem = [
+const otherCities = ocCities.filter(
+  (city) => !cityPages.some((c) => c.name === city),
+);
+
+const whatWeBuild = [
   {
-    them: "\u201cWe partner with a development network\u201d (i.e. handed off to an offshore shop)",
-    us: "Built in-house in Southern California. Founder writes the code.",
+    icon: PhoneCall,
+    title: "AI receptionist and answering service",
+    description:
+      "Answers every call, books the appointment and texts you the details. Call (949) 749-0001 to hear the one that answers our own line.",
+    href: "/services/ai-receptionist-orange-county",
   },
   {
-    them: "Account manager + offshore implementer + ticket queue",
-    us: "Direct line to Chad. Same person scoping, building, and supporting.",
+    icon: Workflow,
+    title: "Business automation",
+    description:
+      "Connect your CRM, calendar, email and accounting so leads, invoices and follow-ups move without anyone copying them between tabs.",
+    href: "/services/business-automation-orange-county",
   },
   {
-    them: "Generic AI \u201cstrategy decks\u201d that take 60 days and ship nothing",
-    us: "Free assessment in week one, working pilot in 2\u20136 weeks.",
+    icon: FileText,
+    title: "Website and automation audit",
+    description:
+      "We review your site, forms and phone path and list the leaks, starting with where callers and form leads go unanswered.",
+    href: "/services/website-automation-audit-orange-county",
   },
   {
-    them: "Vague pricing, retainer locks, monthly minimums",
-    us: "Published pricing. Fixed scope. You own the code on day one.",
-  },
-  {
-    them: "\u201cAI-powered solutions\u201d slideware, no demo",
-    us: "Live AI voice agent on the homepage. Call it from your phone right now.",
+    icon: Bot,
+    title: "Trade demos you can call",
+    description:
+      "HVAC, plumbing, auto and medspa call flows, each built for the questions that trade's callers actually ask.",
+    href: "/demos",
   },
 ];
 
@@ -185,32 +181,12 @@ const faqs = [
     a: "We're based in South Orange County (San Clemente area) and serve clients across all of OC: Irvine, Newport Beach, Costa Mesa, Mission Viejo, Aliso Viejo, Laguna Niguel, Dana Point, Lake Forest, Santa Ana, Anaheim, Huntington Beach. Local meetings welcome. Same time zone always.",
   },
   {
-    q: "Do you outsource to overseas dev teams?",
-    a: "No. Chad McCluskey writes the code, scopes the work, and runs the calls. If a project needs a specialist we bring on a known SoCal contractor we trust. We don't have a hidden offshore implementation arm.",
-  },
-  {
     q: "What does a typical AI project cost for a small business?",
     a: "AI integrations and automations are usually $2,000\u2013$15,000 depending on scope. AI voice agents start around $5,000 plus monthly infrastructure. Websites with built-in AI start around $3,000. We publish pricing and quote fixed scopes \u2014 no hourly mystery bills.",
   },
   {
-    q: "What's the timeline from first call to live system?",
-    a: "Most projects ship in 2\u20136 weeks. The free assessment happens in week one. We agree on scope in week two. Build is the rest. Voice agents tend to be the fastest because we have a known stack \u2014 sometimes live in 10 days.",
-  },
-  {
     q: "My business feels too small for AI. Are you still a fit?",
     a: "Small businesses are the whole reason we exist. The AI consultancies pitching enterprises ignore companies under 50 employees because the deals are too small for them. We've built voice agents, automations, and AI chatbots for shops with 2\u201320 employees. Most of our clients fit that profile.",
-  },
-  {
-    q: "What AI tools do you use? Am I locked into ChatGPT?",
-    a: "We pick the model and platform that fits the job. Claude (Anthropic), GPT (OpenAI), Gemini (Google), open-source models on RunPod \u2014 we've shipped on all of them. We don't have a kickback agreement with any AI vendor, so we recommend what actually works for your data, latency needs, and budget.",
-  },
-  {
-    q: "Will my business data stay private and secure?",
-    a: "Yes. We host on your infrastructure (your Supabase, your Vercel, your Twilio, your FreeSWITCH) so the data never sits in our environment. We sign mutual NDAs by default. For sensitive industries we run AI workloads against private models (no third-party training on your data).",
-  },
-  {
-    q: "How is this different from a digital marketing agency?",
-    a: "Marketing agencies sell campaigns. We build software. The deliverable is working code that runs your business: a voice agent answering calls, an automation processing leads, a chatbot handling support. We don't run ads, we don't post to your social channels. We make the systems behind the scenes work better.",
   },
 ];
 
@@ -404,95 +380,95 @@ export default function OcAiConsultingPage() {
         </div>
       </section>
 
+      {/* Pick your city */}
+      <section className="py-20">
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="max-w-3xl mb-10">
+            <span className="section-kicker">Where we work</span>
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-navy-900 mt-3 mb-4 tracking-tight">
+              Pick your city
+            </h2>
+            <p className="text-lg text-muted-foreground">
+              We&rsquo;re based in San Clemente and meet Orange County clients in
+              person. Each city page covers the businesses we see there and where
+              we meet.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {cityPages.map((c) => (
+              <Link
+                key={c.href}
+                href={c.href}
+                className="group p-6 rounded-md bg-white border border-border hover:border-navy-900/30 transition-all duration-300 hover:shadow-[0_8px_32px_rgba(0,18,46,0.10)]"
+              >
+                <div className="flex items-center gap-2 mb-2">
+                  <MapPin className="w-4 h-4 text-brand" />
+                  <h3 className="font-heading text-lg font-semibold text-navy-900 group-hover:text-brand">
+                    {c.name}
+                  </h3>
+                </div>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  {c.note}
+                </p>
+              </Link>
+            ))}
+            <Link
+              href="/services/ai-receptionist-orange-county"
+              className="group p-6 rounded-md bg-navy-900 text-white border border-navy-900"
+            >
+              <div className="flex items-center gap-2 mb-2">
+                <PhoneCall className="w-4 h-4 text-brand-soft" />
+                <h3 className="font-heading text-lg font-semibold">
+                  Just need the phones answered?
+                </h3>
+              </div>
+              <p className="text-sm text-white/75 leading-relaxed">
+                See the AI receptionist and answering service we build for Orange
+                County businesses.
+              </p>
+            </Link>
+          </div>
+          <p className="text-sm text-muted-foreground mt-8">
+            We also work with clients in {otherCities.join(", ")}, and across
+            Southern California.
+          </p>
+        </div>
+      </section>
+
       {/* What we actually build */}
       <section className="py-20">
         <div className="max-w-6xl mx-auto px-4">
           <div className="text-center mb-12">
             <span className="section-kicker">What we build</span>
             <h2 className="font-heading text-3xl md:text-4xl font-bold text-navy-900 mt-3 mb-4 tracking-tight">
-              What we actually build for OC small businesses
+              What Orange County businesses hire us for
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Real systems, named tools, shipping in weeks not quarters.
+              Most projects start with one of these four.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {whatWeBuild.map((item) => {
               const Icon = item.icon;
               return (
-                <div
+                <Link
                   key={item.title}
+                  href={item.href}
                   className="group p-6 rounded-md bg-white border border-border hover:border-navy-900/30 transition-all duration-300 hover:shadow-[0_8px_32px_rgba(0,18,46,0.10)]"
                 >
                   <div className="p-2.5 rounded-md bg-brand-soft text-brand w-fit mb-4">
                     <Icon className="w-5 h-5" />
                   </div>
-                  <h3 className="font-heading text-lg font-semibold text-navy-900 mb-2">
+                  <h3 className="font-heading text-lg font-semibold text-navy-900 mb-2 group-hover:text-brand">
                     {item.title}
                   </h3>
                   <p className="text-muted-foreground text-sm leading-relaxed">
                     {item.description}
                   </p>
-                </div>
+                </Link>
               );
             })}
-          </div>
-        </div>
-      </section>
-
-      {/* Local builder vs. offshore handoff */}
-      <section className="py-20 bg-soft">
-        <div className="max-w-5xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <span className="section-kicker">Why local matters</span>
-            <h2 className="font-heading text-3xl md:text-4xl font-bold text-navy-900 mt-3 mb-4 tracking-tight">
-              Local builder vs. offshore handoff
-            </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              What you get with us, vs. what other &ldquo;OC AI agencies&rdquo;
-              quietly do behind the scenes.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="p-6 rounded-md bg-white border border-border">
-              <div className="flex items-center gap-2 mb-4">
-                <XCircle className="w-5 h-5 text-red-500" />
-                <h3 className="font-heading font-semibold text-navy-900">
-                  What other shops do
-                </h3>
-              </div>
-              <ul className="space-y-3">
-                {usVsThem.map((row) => (
-                  <li
-                    key={row.them}
-                    className="text-sm text-muted-foreground leading-relaxed"
-                  >
-                    {row.them}
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="p-6 rounded-md bg-white border-2 border-brand/40">
-              <div className="flex items-center gap-2 mb-4">
-                <CheckCircle2 className="w-5 h-5 text-brand" />
-                <h3 className="font-heading font-semibold text-navy-900">
-                  What you get with us
-                </h3>
-              </div>
-              <ul className="space-y-3">
-                {usVsThem.map((row) => (
-                  <li
-                    key={row.us}
-                    className="text-sm text-navy-900 leading-relaxed"
-                  >
-                    {row.us}
-                  </li>
-                ))}
-              </ul>
-            </div>
           </div>
         </div>
       </section>
@@ -565,30 +541,6 @@ export default function OcAiConsultingPage() {
               );
             })}
           </div>
-        </div>
-      </section>
-
-      {/* Cities served */}
-      <section className="py-16">
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          <span className="section-kicker">Where we work</span>
-          <h2 className="font-heading text-2xl md:text-3xl font-bold text-navy-900 mt-3 mb-6 tracking-tight">
-            OC cities we serve
-          </h2>
-          <div className="flex flex-wrap justify-center gap-2">
-            {ocCities.map((city) => (
-              <span
-                key={city}
-                className="px-3 py-1.5 rounded-md bg-soft border border-border text-sm text-navy-900"
-              >
-                {city}
-              </span>
-            ))}
-          </div>
-          <p className="text-sm text-muted-foreground mt-6">
-            Don&rsquo;t see your city? We work across all of Southern California
-            &mdash; just ask.
-          </p>
         </div>
       </section>
 

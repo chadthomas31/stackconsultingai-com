@@ -11,7 +11,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
+    <section className="relative z-10 pt-32 pb-20 md:pt-40 md:pb-28">
       {/* Soft backdrop — no orbs per CLAUDE.md */}
       <div className="absolute inset-0 -z-10 bg-gradient-to-b from-soft via-white to-white" />
 
@@ -37,7 +37,7 @@ export default function Hero() {
         </p>
 
         {/* CTAs — primary is "try the demo" per CLAUDE.md conversion hierarchy */}
-        <div className="animate-fade-in-up animation-delay-300 flex flex-col sm:flex-row gap-3 items-start mb-14">
+        <div className="animate-fade-in-up animation-delay-300 relative z-20 flex flex-col sm:flex-row gap-3 items-start mb-14">
           <button
             onClick={() => scrollTo("assessment")}
             className="btn-cta-call inline-flex items-center gap-2 text-base"

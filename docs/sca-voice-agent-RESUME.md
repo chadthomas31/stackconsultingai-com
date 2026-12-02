@@ -25,7 +25,7 @@ Caller dials a client's DID → Telnyx → LiveKit agent → resolves the tenant
 ✅ Done (7 commits in `sca-voice-agent`, 6 unit tests green):
 - Supabase schema `tenants` / `tenant_configs` / `call_logs` applied to project **`iygtsyuftivmkbpfpdpe`** (RLS on — agent uses service key, anon blocked).
 - SCA seeded as tenant #1 on DID `+19497490001`, consulting persona, voice `cedar`, tightened greeting.
-- `tenant_store.py` (DID→config resolve + call logging + directory match), `notify.py` (Resend email — **proven**, test email sent to chad.mccluskey@gmail.com), consulting persona in `prompts.py`.
+- `tenant_store.py` (DID→config resolve + call logging + directory match), `notify.py` (Resend email — **proven**, test email sent to Chad), consulting persona in `prompts.py`.
 - `agent.py`: resolves tenant by dialed DID (`sip.trunkPhoneNumber`), persona/voice/greeting from config, **`transfer`** tool (LiveKit SIP REFER), **`take_message`** tool (routed voicemail → email + call_log), `send_call_summary` → email + call_log. `TENANT_DID` env lets the playground resolve a tenant without a real call.
 - All keys wired into `~/projects/sca-voice-agent/.env` (gitignored) + validated: **LiveKit, Supabase, Resend, OpenAI (from PBX), Telnyx** — all HTTP 200.
 - A local dev worker was running (`python agent.py dev`, registered to LiveKit Cloud project `stackconsultingai-4zfzi5o5`, US West B). May have been stopped since.
@@ -78,7 +78,7 @@ Adopted LiveKit's **prebuilt tools/tasks** (deterministic, replace prompt-only c
 - Apply out-of-band (do NOT commit real values):
   ```sql
   update tenant_configs set transfer_default='+1XXXXXXXXXX',
-    directory='[{"name":"Chad","email":"chad.mccluskey@gmail.com","cell":"+1..."},
+    directory='[{"name":"Chad","email":"chad@stackconsultingai.com","cell":"+1..."},
                 {"name":"Rob","email":"...","cell":"+1..."}]'::jsonb
   where did='+19497490001';
   ```
