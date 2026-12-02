@@ -5,7 +5,7 @@ import { Phone, MessageSquare, Calendar, Mail, X, ChevronDown } from "lucide-rea
 
 const PHONE = "+19497490001";
 const PHONE_DISPLAY = "(949) 749-0001";
-const EMAIL = "chad.mccluskey@gmail.com";
+const EMAIL = "chad@stackconsultingai.com";
 const BOOK_30 = "https://book.stackconsultingai.com/chad/30min";
 const BOOK_15 = "https://book.stackconsultingai.com/chad/15min";
 
