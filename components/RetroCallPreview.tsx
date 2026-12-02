@@ -141,7 +141,7 @@ export default function RetroCallPreview() {
         business: scenario.business,
         phase,
       }),
-    [callerText, phase, response, scenario.business],
+    [phase, scenario.business],
   );
 
   function chooseScenario(id: string) {

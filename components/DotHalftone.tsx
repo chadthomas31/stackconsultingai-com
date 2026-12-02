@@ -113,8 +113,11 @@ export default function DotHalftone({
       sctx.drawImage(img, (bw - dw) / 2, (bh - dh) / 2, dw, dh);
       const { data } = sctx.getImageData(0, 0, bw, bh);
 
-      const gTop = gradient ? hexRgb(gradient[0]) : null;
-      const gBot = gradient ? hexRgb(gradient[1]) : null;
+      // Read the colors from gradKey (a string) so a new array literal on each
+      // parent render does not restart the effect.
+      const [gradTop, gradBottom] = gradKey ? gradKey.split("|") : [];
+      const gTop = gradTop ? hexRgb(gradTop) : null;
+      const gBot = gradBottom ? hexRgb(gradBottom) : null;
       const dots: Dot[] = [];
 
       for (let yy = 0; yy < rows; yy++) {

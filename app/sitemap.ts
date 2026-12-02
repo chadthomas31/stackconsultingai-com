@@ -9,6 +9,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/tools`, lastModified: new Date('2026-03-16'), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/tools/speed-checker`, lastModified: new Date('2026-03-16'), changeFrequency: 'monthly', priority: 0.6 },
     { url: `${baseUrl}/tools/seo-audit`, lastModified: new Date('2026-03-16'), changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${baseUrl}/tools/missed-call-calculator`, lastModified: new Date('2026-11-19'), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/tools/roi-calculator`, lastModified: new Date('2026-03-16'), changeFrequency: 'monthly', priority: 0.6 },
     { url: `${baseUrl}/tools/timeline-estimator`, lastModified: new Date('2026-03-16'), changeFrequency: 'monthly', priority: 0.6 },
     { url: `${baseUrl}/tools/tech-stack`, lastModified: new Date('2026-03-16'), changeFrequency: 'monthly', priority: 0.6 },
