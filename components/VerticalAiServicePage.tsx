@@ -40,6 +40,19 @@ export type VerticalAiServiceConfig = {
     label: string;
     href: string;
   }>;
+  /** Optional live line visitors can call to hear the agent. */
+  demoLine?: {
+    display: string;
+    tel: string;
+    note: string;
+  };
+  /** Optional per-trade cards, each linking to a deeper page or demo. */
+  trades?: Array<{
+    title: string;
+    detail: string;
+    href: string;
+    linkLabel: string;
+  }>;
 };
 
 const icons = [PhoneCall, Bot, Workflow, Plug];
@@ -131,6 +144,18 @@ export default function VerticalAiServicePage({
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </Link>
               </div>
+              {config.demoLine ? (
+                <div className="mt-6 rounded-md border border-border bg-white p-4 max-w-xl">
+                  <a
+                    href={`tel:${config.demoLine.tel}`}
+                    className="inline-flex items-center gap-2 font-heading text-lg font-semibold text-navy-900 hover:text-brand"
+                  >
+                    <PhoneCall className="w-5 h-5 text-brand" aria-hidden="true" />
+                    Call it yourself: {config.demoLine.display}
+                  </a>
+                  <p className="mt-1 text-sm text-muted-foreground">{config.demoLine.note}</p>
+                </div>
+              ) : null}
             </div>
 
             <div className="rounded-md border border-border bg-white p-6 shadow-sm">
@@ -186,6 +211,36 @@ export default function VerticalAiServicePage({
           </div>
         </div>
       </section>
+
+      {config.trades?.length ? (
+        <section className="pb-20 px-4">
+          <div className="max-w-6xl mx-auto">
+            <span className="section-kicker">Built for your trade</span>
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-navy-900 mt-3 mb-8">
+              Each trade gets its own call flow.
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {config.trades.map((trade) => (
+                <div key={trade.href} className="rounded-md bg-white border border-border p-6">
+                  <h3 className="font-heading text-xl font-semibold text-navy-900 mb-2">
+                    {trade.title}
+                  </h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+                    {trade.detail}
+                  </p>
+                  <Link
+                    href={trade.href}
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-brand hover:text-navy-900"
+                  >
+                    {trade.linkLabel}
+                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  </Link>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       <section className="py-20 px-4 bg-soft">
         <div className="max-w-6xl mx-auto">

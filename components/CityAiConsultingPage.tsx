@@ -35,6 +35,15 @@ export type CityConfig = {
   localProof?: string;
   /** 2–4 neighbor cities for crosslinking */
   neighbors: CityNeighbor[];
+  /** Optional city-specific cards: the businesses we see there and what we build for them */
+  localSections?: Array<{
+    title: string;
+    detail: string;
+    href?: string;
+    linkLabel?: string;
+  }>;
+  /** Optional city-specific FAQs, shown before the shared ones */
+  extraFaqs?: Array<{ q: string; a: string }>;
 };
 
 const whatWeBuild = [
@@ -189,10 +198,24 @@ export default function CityAiConsultingPage({
 }: {
   config: CityConfig;
 }) {
-  const { name, slug, cityFlavor, presenceAnswer, localProof, neighbors } =
-    config;
+  const {
+    name,
+    slug,
+    cityFlavor,
+    presenceAnswer,
+    localProof,
+    neighbors,
+    localSections,
+    extraFaqs,
+  } = config;
   const SERVICE_URL = `https://stackconsultingai.com/services/ai-consulting-${slug}`;
-  const faqs = buildFaqs(name, presenceAnswer);
+  const sharedFaqs = buildFaqs(name, presenceAnswer);
+  // Cities with their own FAQs keep only the presence, cost and timeline answers.
+  const faqs = extraFaqs?.length
+    ? [sharedFaqs[0], ...extraFaqs, sharedFaqs[2], sharedFaqs[3]]
+    : sharedFaqs;
+  // Cities with their own sections replace the generic build grid and comparison.
+  const showGeneric = !localSections?.length;
 
   const serviceJsonLd = {
     "@context": "https://schema.org",
@@ -379,7 +402,44 @@ export default function CityAiConsultingPage({
         </div>
       </section>
 
+      {localSections?.length ? (
+        <section className="py-20">
+          <div className="max-w-6xl mx-auto px-4">
+            <span className="section-kicker">{name} businesses</span>
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-navy-900 mt-3 mb-8 tracking-tight">
+              What we build for {name} businesses
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {localSections.map((item) => (
+                <div
+                  key={item.title}
+                  className="p-6 rounded-md bg-white border border-border"
+                >
+                  <h3 className="font-heading text-lg font-semibold text-navy-900 mb-2">
+                    {item.title}
+                  </h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed">
+                    {item.detail}
+                  </p>
+                  {item.href && item.linkLabel ? (
+                    <Link
+                      href={item.href}
+                      className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-brand hover:text-navy-900"
+                    >
+                      {item.linkLabel}
+                      <ArrowRight className="w-4 h-4" />
+                    </Link>
+                  ) : null}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
       {/* What we build */}
+      {showGeneric ? (
+        <>
       <section className="py-20">
         <div className="max-w-6xl mx-auto px-4">
           <div className="text-center mb-12">
@@ -415,8 +475,12 @@ export default function CityAiConsultingPage({
           </div>
         </div>
       </section>
+        </>
+      ) : null}
 
       {/* Local builder vs offshore */}
+      {showGeneric ? (
+        <>
       <section className="py-20 bg-soft">
         <div className="max-w-5xl mx-auto px-4">
           <div className="text-center mb-12">
@@ -471,6 +535,8 @@ export default function CityAiConsultingPage({
           </div>
         </div>
       </section>
+        </>
+      ) : null}
 
       {/* Real results */}
       <section className="py-20">

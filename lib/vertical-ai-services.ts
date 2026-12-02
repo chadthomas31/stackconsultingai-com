@@ -4,10 +4,40 @@ export const verticalAiServices = {
   "ai-receptionist-orange-county": {
     slug: "ai-receptionist-orange-county",
     label: "AI Receptionist Orange County",
-    eyebrow: "AI receptionist · Orange County",
-    title: "AI receptionist builds for Orange County businesses that miss calls.",
+    eyebrow: "AI receptionist & answering service · Orange County",
+    title: "An AI receptionist that answers every call for your Orange County business.",
     description:
-      "We build phone agents that answer after hours, qualify leads, book appointments, and hand off to your team with call notes. Local implementation from San Clemente, using FreeSWITCH, OpenAI Realtime, and the systems you already run.",
+      "An AI receptionist and answering service for Orange County businesses. It answers every call 24/7, books the appointment, and texts you the details.",
+    trades: [
+      {
+        title: "HVAC",
+        detail:
+          "Triages emergencies like a gas smell or no heat with an elderly caller, captures ZIP, brand and system age, and books around existing jobs.",
+        href: "/services/ai-receptionist-for-hvac",
+        linkLabel: "AI receptionist for HVAC",
+      },
+      {
+        title: "Plumbing",
+        detail:
+          "Asks first whether water is actively flowing, walks the caller to the main shut-off, and books the next emergency slot.",
+        href: "/demos/plumbing",
+        linkLabel: "Hear the plumbing demo",
+      },
+      {
+        title: "Auto repair",
+        detail:
+          "Captures year, make, model and symptoms in plain conversation, then books a drop-off or mobile slot by ZIP.",
+        href: "/services/ai-receptionist-for-auto-shops",
+        linkLabel: "AI receptionist for auto shops",
+      },
+      {
+        title: "Medspas",
+        detail:
+          "Greets new and returning clients, books the treatment and preferred provider, and never quotes prices or makes medical claims.",
+        href: "/services/ai-receptionist-for-medspas",
+        linkLabel: "AI receptionist for medspas",
+      },
+    ],
     audience: "local service businesses",
     proof:
       "The same voice-agent stack powers Stack's live assessment line and vertical demos for HVAC, plumbing, auto, and medspa workflows.",
@@ -70,10 +100,19 @@ export const verticalAiServices = {
         q: "What does an AI receptionist cost?",
         a: "Most pilots start around $5,000 plus phone and model usage. Multi-location or multi-persona builds cost more, but we scope fixed-price before writing code.",
       },
+      {
+        q: "Can I hear it before I buy?",
+        a: "Yes. Our demos page has working call flows for HVAC, plumbing, auto repair and medspas. Pick your trade and hear how it handles a real caller.",
+      },
+      {
+        q: "Is it legal for an AI to answer and record calls in California?",
+        a: "California requires every party's consent before a call is recorded. The first thing a caller hears is that they have reached an automated assistant and that the call is recorded, and a caller who objects can reach a person. Our California call-recording guide covers the details; it is general information, not legal advice.",
+      },
     ],
     related: [
       { label: "AI Receptionist pillar", href: "/ai-receptionist" },
       { label: "Live demos", href: "/demos" },
+      { label: "California call-recording rules", href: "/stack-report/ai-phone-system-california-cipa-compliance" },
       { label: "AI Consulting Orange County", href: "/services/ai-consulting-orange-county" },
     ],
   },
