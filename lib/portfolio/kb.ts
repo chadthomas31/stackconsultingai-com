@@ -30,7 +30,7 @@ export const KB_CHUNKS: KbChunk[] = [
   {
     id: "ai-receptionist-pricing",
     source: "AI Receptionist · Pricing",
-    text: "The AI Receptionist starts with a free 14-day pilot: no setup fee and no credit card. After the pilot there are three monthly plans with no contract and no setup fee. After-hours is $149/month for nights and weekends with 100 minutes of calls included. Shop is $299/month for overflow plus after-hours with 400 minutes included. Full front desk is $499/month for every call, with calendar booking and 1,200 minutes included. Multi-location or custom phone-system builds are quoted after a call.",
+    text: "The AI Receptionist starts with a free 14-day pilot: no setup fee and no credit card. After the pilot there are four monthly plans with no contract and no setup fee. Starter is $49/month for low call volume, nights only, with 60 minutes included. After-hours is $149/month for nights and weekends with 100 minutes of calls included. Shop is $299/month for overflow plus after-hours with 400 minutes included. Full front desk is $499/month for every call, with calendar booking and 1,200 minutes included. If a client goes over their minutes, calls still get answered; if it happens two months in a row, we call about the next plan. No surprise charges. Founding clients: the first 10 shops get half off their first 3 months (Starter $25) in exchange for honest feedback, and a review if they are happy. Multi-location or custom phone-system builds are quoted after a call.",
   },
   {
     id: "ai-receptionist-timeline",
@@ -60,7 +60,7 @@ export const KB_CHUNKS: KbChunk[] = [
   {
     id: "comparison-vs-answering-services",
     source: "Comparison · Answering Services",
-    text: "Goodcall, Smith.ai, and Ruby are subscription answering services that charge per minute or per call indefinitely. PolyAI sells to enterprise only. Self-serve AI apps such as Goodcall, Rosie, and Dialzara are inexpensive but the owner sets up and tunes them. The AI Receptionist by Stack Consulting AI is done for you: we write the script for the trade, test it, and tune it from real calls. It starts with a free 14-day pilot, then a monthly plan ($149, $299, or $499) with no setup fee and no contract, built on FreeSWITCH with full control over voice persona and script.",
+    text: "Goodcall, Smith.ai, and Ruby are subscription answering services that charge per minute or per call indefinitely. PolyAI sells to enterprise only. Self-serve AI apps such as Goodcall, Rosie, and Dialzara are inexpensive but the owner sets up and tunes them. The AI Receptionist by Stack Consulting AI is done for you: we write the script for the trade, test it, and tune it from real calls. It starts with a free 14-day pilot, then a monthly plan ($49, $149, $299, or $499) with no setup fee and no contract, built on FreeSWITCH with full control over voice persona and script.",
   },
   {
     id: "what-not-built",

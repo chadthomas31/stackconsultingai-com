@@ -18,7 +18,7 @@ Stack Consulting AI sets up 24/7 AI phone receptionists that answer calls, ask t
 ## AI receptionist
 
 - [AI Receptionist](https://stackconsultingai.com/ai-receptionist): 24/7 phone agent that answers, qualifies callers, books appointments, transfers to a human when needed, and emails the transcript
-- Pricing: free 14-day pilot (no setup fee, no card), then monthly with no contract: After-hours $149/mo, Shop $299/mo, Full front desk $499/mo
+- Pricing: free 14-day pilot (no setup fee, no card), then monthly with no contract: Starter $49/mo (60 min), After-hours $149/mo (100 min), Shop $299/mo (400 min), Full front desk $499/mo (1,200 min); going over never adds surprise charges. Founding clients: the first 10 shops get half off their first 3 months (Starter $25) in exchange for honest feedback, and a review if they are happy.
 - [AI Receptionist for Orange County businesses](https://stackconsultingai.com/services/ai-receptionist-orange-county): AI receptionist and answering service for Orange County businesses, with common questions answered
 - [AI Receptionist for HVAC companies](https://stackconsultingai.com/services/ai-receptionist-for-hvac): screens no-heat, no-cool, maintenance, quote, and emergency calls and routes job details to dispatch
 - [AI Receptionist for med spas](https://stackconsultingai.com/services/ai-receptionist-for-medspas): treatment interest, consultation routing, booking windows, and handoff to staff
