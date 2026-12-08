@@ -246,7 +246,7 @@ const serviceJsonLd = {
       url: SERVICE_URL,
     },
     ...[
-      ["Starter plan", "49", "Low call volume, nights only, 60 minutes of calls included."],
+      ["Starter plan", "49", "Low call volume, 60 minutes of calls included."],
       ["After-hours plan", "149", "Nights and weekends, 100 minutes of calls included."],
       ["Shop plan", "299", "Overflow plus after-hours, 400 minutes of calls included."],
       ["Full front desk plan", "499", "Every call, with calendar booking, 1,200 minutes of calls included."],

@@ -6,7 +6,7 @@ import Link from "next/link";
 // Plans by call volume. Minutes are estimated from missed calls at 2.5 minutes a call.
 const MINUTES_PER_CALL = 2.5;
 const PLANS = [
-  { name: "Starter", price: 49, minutes: 60, blurb: "Low call volume, nights only" },
+  { name: "Starter", price: 49, minutes: 60, blurb: "Low call volume, any time of day" },
   { name: "After-hours", price: 149, minutes: 100, blurb: "Nights and weekends" },
   { name: "Shop", price: 299, minutes: 400, blurb: "Overflow plus after-hours" },
   { name: "Full front desk", price: 499, minutes: 1200, blurb: "Every call, with calendar booking" },
