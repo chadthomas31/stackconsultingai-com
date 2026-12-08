@@ -372,8 +372,8 @@ export default function AiReceptionistPage() {
         <div className="max-w-4xl mx-auto px-4">
           <span className="section-kicker">The reality</span>
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-navy-900 mt-3 mb-6 tracking-tight">
-            Voicemail loses leads. Answering services cost $4 a minute. Both
-            options stink.
+            Voicemail loses leads. Answering services charge by the minute.
+            Both options stink.
           </h2>
           <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
             Self-serve apps like Goodcall, Rosie, and Dialzara are cheap, but
