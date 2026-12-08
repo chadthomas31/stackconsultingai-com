@@ -103,7 +103,7 @@ export const verticalAiServices = {
       },
       {
         q: "What does an AI receptionist cost?",
-        a: "Start with a free 14-day pilot: no setup fee and no card. After that it's a monthly plan with no contract: After-hours $149, Shop $299 (overflow plus after-hours), or Full front desk $499 (every call, with calendar booking). Multi-location or custom phone-system builds are quoted after a call.",
+        a: "Start with a free 14-day pilot: no setup fee and no card. After that it's a monthly plan with no contract: Starter $49 (60 minutes, for low call volume), After-hours $149 (100 minutes), Shop $299 (400 minutes, overflow plus after-hours), or Full front desk $499 (1,200 minutes, with calendar booking). Go over your minutes and calls still get answered; if it happens two months in a row, we call you about the next plan. No surprise charges.",
       },
       {
         q: "Can I hear it before I buy?",
@@ -166,6 +166,10 @@ export const verticalAiServices = {
       { metric: "GA4", label: "Lead visibility", detail: "Tie HVAC landing-page traffic to calls and booked jobs." },
     ],
     faqs: [
+      {
+        q: "What does an AI receptionist cost?",
+        a: "Start with a free 14-day pilot: no setup fee and no card. After that it's a monthly plan with no contract: Starter $49 (60 minutes, for low call volume), After-hours $149 (100 minutes), Shop $299 (400 minutes, overflow plus after-hours), or Full front desk $499 (1,200 minutes, with calendar booking). Go over your minutes and calls still get answered; if it happens two months in a row, we call you about the next plan. No surprise charges.",
+      },
       {
         q: "Can the AI book directly on our HVAC calendar?",
         a: "Yes, if your scheduling process has clean availability rules. If not, we start with qualified callback routing and add booking after the workflow is stable.",
@@ -231,6 +235,10 @@ export const verticalAiServices = {
     ],
     faqs: [
       {
+        q: "What does an AI receptionist cost?",
+        a: "Start with a free 14-day pilot: no setup fee and no card. After that it's a monthly plan with no contract: Starter $49 (60 minutes, for low call volume), After-hours $149 (100 minutes), Shop $299 (400 minutes, overflow plus after-hours), or Full front desk $499 (1,200 minutes, with calendar booking). Go over your minutes and calls still get answered; if it happens two months in a row, we call you about the next plan. No surprise charges.",
+      },
+      {
         q: "Can the AI give treatment prices?",
         a: "It can share approved general language if you provide it, but it should route final pricing and eligibility to your provider or front desk.",
       },
@@ -294,6 +302,10 @@ export const verticalAiServices = {
       { metric: "Fast", label: "Advisor prep", detail: "Fewer cold callbacks with missing vehicle details." },
     ],
     faqs: [
+      {
+        q: "What does an AI receptionist cost?",
+        a: "Start with a free 14-day pilot: no setup fee and no card. After that it's a monthly plan with no contract: Starter $49 (60 minutes, for low call volume), After-hours $149 (100 minutes), Shop $299 (400 minutes, overflow plus after-hours), or Full front desk $499 (1,200 minutes, with calendar booking). Go over your minutes and calls still get answered; if it happens two months in a row, we call you about the next plan. No surprise charges.",
+      },
       {
         q: "Can it quote repair prices?",
         a: "It should not guess repair pricing. It can collect details, share approved diagnostic fee language, and route the request to your advisor.",

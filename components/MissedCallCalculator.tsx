@@ -6,6 +6,7 @@ import Link from "next/link";
 // Plans by call volume. Minutes are estimated from missed calls at 2.5 minutes a call.
 const MINUTES_PER_CALL = 2.5;
 const PLANS = [
+  { name: "Starter", price: 49, minutes: 60, blurb: "Low call volume, any time of day" },
   { name: "After-hours", price: 149, minutes: 100, blurb: "Nights and weekends" },
   { name: "Shop", price: 299, minutes: 400, blurb: "Overflow plus after-hours" },
   { name: "Full front desk", price: 499, minutes: 1200, blurb: "Every call, with calendar booking" },
@@ -183,7 +184,7 @@ export default function MissedCallCalculator() {
 
         <div className="mt-14">
           <h2 className="font-heading text-xl font-bold text-navy-900">Plans</h2>
-          <ul className="mt-4 grid gap-4 md:grid-cols-3">
+          <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {PLANS.map((p) => (
               <li
                 key={p.name}
@@ -203,6 +204,12 @@ export default function MissedCallCalculator() {
               </li>
             ))}
           </ul>
+          <p className="mt-4 text-sm text-navy-900/70">
+            Every plan starts with a free 14-day pilot. No setup fee, no contract. Go over your
+            minutes and calls still get answered; if it happens two months in a row, we call you
+            about the next plan. No surprise charges. Founding clients: the first 10 shops get half
+            off their first 3 months.
+          </p>
         </div>
 
         <div className="mt-10 rounded-md bg-soft p-6">

@@ -142,7 +142,7 @@ const tiers = [
   },
   {
     name: "Keep It Running",
-    price: "$149–$499/mo",
+    price: "$49–$499/mo",
     cadence: "only after it works, no contract",
     pitch:
       "Once the pilot is catching real leads and the owner is happy, keep it on and add booking, CRM, bilingual routing, analytics, and deeper phone-system control.",
@@ -155,10 +155,13 @@ const tiers = [
       "Monthly script improvements from real calls",
       "CRM or Google Sheet logging",
       "Upgrade credit toward a custom phone system",
+      "Starter $49/mo (60 min, low call volume)",
       "After-hours $149/mo (100 min of calls)",
       "Shop $299/mo (400 min, overflow + after-hours)",
       "Full front desk $499/mo (1,200 min, with booking)",
       "No setup fee, cancel any month",
+      "Over your minutes? Calls still get answered; no surprise charges",
+      "Founding clients: first 10 shops get half off for 3 months",
     ],
     ctaLabel: "Upgrade after it works",
     ctaHref: "/#contact",
@@ -177,7 +180,7 @@ const faqs = [
   },
   {
     q: "Do I really need to spend thousands before I know this works?",
-    a: "No. Start with the free 14-day missed-call pilot, with no setup fee and no card. The goal is simple: stop missed calls from dying in voicemail, collect the caller details, and send you the lead. If it helps, keep it on a monthly plan: After-hours $149, Shop $299, or Full front desk $499, with no contract.",
+    a: "No. Start with the free 14-day missed-call pilot, with no setup fee and no card. The goal is simple: stop missed calls from dying in voicemail, collect the caller details, and send you the lead. If it helps, keep it on a monthly plan with no contract: Starter $49, After-hours $149, Shop $299, or Full front desk $499. Go over your minutes and calls still get answered, with no surprise charges.",
   },
   {
     q: "What does the voice sound like?",
@@ -243,6 +246,7 @@ const serviceJsonLd = {
       url: SERVICE_URL,
     },
     ...[
+      ["Starter plan", "49", "Low call volume, 60 minutes of calls included."],
       ["After-hours plan", "149", "Nights and weekends, 100 minutes of calls included."],
       ["Shop plan", "299", "Overflow plus after-hours, 400 minutes of calls included."],
       ["Full front desk plan", "499", "Every call, with calendar booking, 1,200 minutes of calls included."],
@@ -372,8 +376,8 @@ export default function AiReceptionistPage() {
         <div className="max-w-4xl mx-auto px-4">
           <span className="section-kicker">The reality</span>
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-navy-900 mt-3 mb-6 tracking-tight">
-            Voicemail loses leads. Answering services cost $4 a minute. Both
-            options stink.
+            Voicemail loses leads. Answering services charge by the minute.
+            Both options stink.
           </h2>
           <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
             Self-serve apps like Goodcall, Rosie, and Dialzara are cheap, but
@@ -630,7 +634,8 @@ export default function AiReceptionistPage() {
             <p className="text-lg text-muted-foreground">
               People are struggling. The offer is simple: let us help first.
               If the 14-day pilot catches leads and you want to keep it, pick a
-              monthly plan from $149. No setup fee, no contract.
+              monthly plan from $49. No setup fee, no contract. Founding clients: the first 10
+              shops get half off their first 3 months.
             </p>
           </div>
 
