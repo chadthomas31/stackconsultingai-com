@@ -155,7 +155,9 @@ const tiers = [
       "Monthly script improvements from real calls",
       "CRM or Google Sheet logging",
       "Upgrade credit toward a custom phone system",
-      "After-hours $149 · Shop $299 · Full front desk $499",
+      "After-hours $149/mo (100 min of calls)",
+      "Shop $299/mo (400 min, overflow + after-hours)",
+      "Full front desk $499/mo (1,200 min, with booking)",
       "No setup fee, cancel any month",
     ],
     ctaLabel: "Upgrade after it works",
@@ -374,10 +376,10 @@ export default function AiReceptionistPage() {
             options stink.
           </h2>
           <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-            Goodcall, Smith.ai, and Ruby will rent you a receptionist for
-            $300&ndash;$1,200 a month forever. PolyAI builds enterprise-only.
-            DIY no-code voice tools can work, but most owners do not want
-            another dashboard to babysit.
+            Self-serve apps like Goodcall, Rosie, and Dialzara are cheap, but
+            you set them up, write the script, and tune them yourself. Human
+            answering services like Smith.ai and Ruby cost more per call.
+            Most owners do not want another dashboard to babysit.
           </p>
           <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
             The answer is not a giant phone-system rebuild on day one. The

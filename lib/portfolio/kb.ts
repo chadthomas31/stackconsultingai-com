@@ -60,7 +60,7 @@ export const KB_CHUNKS: KbChunk[] = [
   {
     id: "comparison-vs-answering-services",
     source: "Comparison · Answering Services",
-    text: "Goodcall, Smith.ai, and Ruby are subscription answering services that charge per minute or per call indefinitely. PolyAI sells to enterprise only. The AI Receptionist by Stack Consulting AI is a one-time build on FreeSWITCH that the client owns — lower long-term cost, no per-minute markup, full control over voice persona and script.",
+    text: "Goodcall, Smith.ai, and Ruby are subscription answering services that charge per minute or per call indefinitely. PolyAI sells to enterprise only. Self-serve AI apps such as Goodcall, Rosie, and Dialzara are inexpensive but the owner sets up and tunes them. The AI Receptionist by Stack Consulting AI is done for you: we write the script for the trade, test it, and tune it from real calls. It starts with a free 14-day pilot, then a monthly plan ($149, $299, or $499) with no setup fee and no contract, built on FreeSWITCH with full control over voice persona and script.",
   },
   {
     id: "what-not-built",
