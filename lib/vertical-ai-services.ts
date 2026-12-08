@@ -103,7 +103,7 @@ export const verticalAiServices = {
       },
       {
         q: "What does an AI receptionist cost?",
-        a: "Most pilots start around $5,000 plus phone and model usage. Multi-location or multi-persona builds cost more, but we scope fixed-price before writing code.",
+        a: "Start with a free 14-day pilot: no setup fee and no card. After that it's a monthly plan with no contract: After-hours $149, Shop $299 (overflow plus after-hours), or Full front desk $499 (every call, with calendar booking). Multi-location or custom phone-system builds are quoted after a call.",
       },
       {
         q: "Can I hear it before I buy?",

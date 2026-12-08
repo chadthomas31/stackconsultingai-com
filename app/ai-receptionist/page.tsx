@@ -124,7 +124,7 @@ const tiers = [
   {
     name: "Free Missed Call Pilot",
     price: "Free",
-    cadence: "limited starter pilot",
+    cadence: "14 days, no card",
     pitch:
       "For the owner who just needs help right now. We answer missed calls, capture the lead, and send it to you. If it helps your business, then we talk about keeping it on.",
     bullets: [
@@ -142,8 +142,8 @@ const tiers = [
   },
   {
     name: "Keep It Running",
-    price: "Custom",
-    cadence: "only after it works",
+    price: "$149–$499/mo",
+    cadence: "only after it works, no contract",
     pitch:
       "Once the pilot is catching real leads and the owner is happy, keep it on and add booking, CRM, bilingual routing, analytics, and deeper phone-system control.",
     bullets: [
@@ -155,6 +155,8 @@ const tiers = [
       "Monthly script improvements from real calls",
       "CRM or Google Sheet logging",
       "Upgrade credit toward a custom phone system",
+      "After-hours $149 · Shop $299 · Full front desk $499",
+      "No setup fee, cancel any month",
     ],
     ctaLabel: "Upgrade after it works",
     ctaHref: "/#contact",
@@ -173,7 +175,7 @@ const faqs = [
   },
   {
     q: "Do I really need to spend thousands before I know this works?",
-    a: "No. Start with the free missed-call pilot. The goal is simple: stop missed calls from dying in voicemail, collect the caller details, and send you the lead. If it helps, then we talk about what it should cost to keep running.",
+    a: "No. Start with the free 14-day missed-call pilot, with no setup fee and no card. The goal is simple: stop missed calls from dying in voicemail, collect the caller details, and send you the lead. If it helps, keep it on a monthly plan: After-hours $149, Shop $299, or Full front desk $499, with no contract.",
   },
   {
     q: "What does the voice sound like?",
@@ -232,12 +234,31 @@ const serviceJsonLd = {
       "@type": "Offer",
       name: "Free Missed Call Pilot",
       description:
-        "Free starter AI receptionist pilot for missed calls, caller qualification, transfer, and email/text summaries.",
+        "Free 14-day AI receptionist pilot for missed calls, caller qualification, transfer, and email/text summaries. No setup fee, no card.",
       price: "0",
       priceCurrency: "USD",
       availability: "https://schema.org/InStock",
       url: SERVICE_URL,
     },
+    ...[
+      ["After-hours plan", "149", "Nights and weekends, 100 minutes of calls included."],
+      ["Shop plan", "299", "Overflow plus after-hours, 400 minutes of calls included."],
+      ["Full front desk plan", "499", "Every call, with calendar booking, 1,200 minutes of calls included."],
+    ].map(([name, price, description]) => ({
+      "@type": "Offer",
+      name,
+      description: `${description} No setup fee, no contract.`,
+      price,
+      priceCurrency: "USD",
+      priceSpecification: {
+        "@type": "UnitPriceSpecification",
+        price,
+        priceCurrency: "USD",
+        unitCode: "MON",
+      },
+      availability: "https://schema.org/InStock",
+      url: SERVICE_URL,
+    })),
   ],
   url: SERVICE_URL,
 };
@@ -606,8 +627,8 @@ export default function AiReceptionistPage() {
             </h2>
             <p className="text-lg text-muted-foreground">
               People are struggling. The offer is simple: let us help first.
-              If the pilot catches leads and you want to keep it, then we talk
-              about a fair monthly plan.
+              If the 14-day pilot catches leads and you want to keep it, pick a
+              monthly plan from $149. No setup fee, no contract.
             </p>
           </div>
 

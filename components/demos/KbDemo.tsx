@@ -14,7 +14,7 @@ type Turn =
   | { role: "assistant"; text: string; citations: Citation[]; pending?: boolean };
 
 const SUGGESTED = [
-  "What are the AI Receptionist Pilot and Production tiers?",
+  "How much does the AI Receptionist cost?",
   "What's included in the Workflow Audit vs the Full AI Readiness Audit?",
   "How does Stack Consulting handle customer data privacy?",
   "How does the AI Receptionist compare to Smith.ai or Ruby?",

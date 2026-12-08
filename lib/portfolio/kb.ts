@@ -30,7 +30,7 @@ export const KB_CHUNKS: KbChunk[] = [
   {
     id: "ai-receptionist-pricing",
     source: "AI Receptionist · Pricing",
-    text: "The AI Receptionist comes in two tiers. The Pilot tier is $4,997 one-time setup with approximately $300/month infrastructure cost. It includes a single phone line, one calendar integration, one CRM webhook, email transcripts, and warm transfer to a single destination, plus 30 days of post-launch tuning. The Production tier is $9,997 one-time setup with approximately $500/month infrastructure cost. It includes multiple lines and personas, IVR routing, after-hours rules, English plus Spanish, multiple integrations, analytics dashboard, custom escalation paths, 60 days of tuning, and an uptime SLA.",
+    text: "The AI Receptionist starts with a free 14-day pilot: no setup fee and no credit card. After the pilot there are three monthly plans with no contract and no setup fee. After-hours is $149/month for nights and weekends with 100 minutes of calls included. Shop is $299/month for overflow plus after-hours with 400 minutes included. Full front desk is $499/month for every call, with calendar booking and 1,200 minutes included. Multi-location or custom phone-system builds are quoted after a call.",
   },
   {
     id: "ai-receptionist-timeline",
