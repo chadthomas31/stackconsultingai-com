@@ -30,7 +30,7 @@ export const KB_CHUNKS: KbChunk[] = [
   {
     id: "ai-receptionist-pricing",
     source: "AI Receptionist · Pricing",
-    text: "The AI Receptionist comes in two tiers. The Pilot tier is $4,997 one-time setup with approximately $300/month infrastructure cost. It includes a single phone line, one calendar integration, one CRM webhook, email transcripts, and warm transfer to a single destination, plus 30 days of post-launch tuning. The Production tier is $9,997 one-time setup with approximately $500/month infrastructure cost. It includes multiple lines and personas, IVR routing, after-hours rules, English plus Spanish, multiple integrations, analytics dashboard, custom escalation paths, 60 days of tuning, and an uptime SLA.",
+    text: "The AI Receptionist starts with a free 14-day pilot: no setup fee and no credit card. After the pilot there are three monthly plans with no contract and no setup fee. After-hours is $149/month for nights and weekends with 100 minutes of calls included. Shop is $299/month for overflow plus after-hours with 400 minutes included. Full front desk is $499/month for every call, with calendar booking and 1,200 minutes included. Multi-location or custom phone-system builds are quoted after a call.",
   },
   {
     id: "ai-receptionist-timeline",
@@ -60,7 +60,7 @@ export const KB_CHUNKS: KbChunk[] = [
   {
     id: "comparison-vs-answering-services",
     source: "Comparison · Answering Services",
-    text: "Goodcall, Smith.ai, and Ruby are subscription answering services that charge per minute or per call indefinitely. PolyAI sells to enterprise only. The AI Receptionist by Stack Consulting AI is a one-time build on FreeSWITCH that the client owns — lower long-term cost, no per-minute markup, full control over voice persona and script.",
+    text: "Goodcall, Smith.ai, and Ruby are subscription answering services that charge per minute or per call indefinitely. PolyAI sells to enterprise only. Self-serve AI apps such as Goodcall, Rosie, and Dialzara are inexpensive but the owner sets up and tunes them. The AI Receptionist by Stack Consulting AI is done for you: we write the script for the trade, test it, and tune it from real calls. It starts with a free 14-day pilot, then a monthly plan ($149, $299, or $499) with no setup fee and no contract, built on FreeSWITCH with full control over voice persona and script.",
   },
   {
     id: "what-not-built",

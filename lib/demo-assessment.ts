@@ -183,7 +183,7 @@ export const DEMO_ASSESSMENT: Assessment = {
     {
       toolId: "freeswitch-ai-ivr",
       why: "A custom VoIP AI voice agent answers after-hours calls, confirms availability, and books reservations directly — preventing those inquiries from leaking to OTA bookings. This is the single biggest revenue lever for a small hotel.",
-      estimatedSetupCost: "$150/mo + $3,000–5,000 setup",
+      estimatedSetupCost: "$149–$499/mo, no setup fee (free 14-day pilot)",
     },
     {
       toolId: "speed-to-lead-chatbot",
