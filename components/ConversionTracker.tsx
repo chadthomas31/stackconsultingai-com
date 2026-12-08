@@ -23,7 +23,7 @@ function eventForHref(href: string) {
   if (href.startsWith("tel:")) return "phone_click";
   if (href.startsWith("sms:")) return "sms_click";
   if (href.startsWith("mailto:")) return "email_click";
-  if (href.includes("calendar.app.google") || href.includes("book.stackconsultingai.com")) return "book_consultation_click";
+  if (href.includes("calendar.app.google") || href.includes("book.stackconsultingai.com") || /^(https:\/\/stackconsultingai\.com)?\/book\/?$/.test(href)) return "book_consultation_click";
   if (href === "#contact" || href.endsWith("/#contact")) return "contact_cta_click";
   if (href.includes("/free-ai-site-audit") || href.includes("/tools/site-audit")) {
     return "ai_audit_request_click";

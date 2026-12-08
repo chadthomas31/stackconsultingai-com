@@ -1,68 +1,81 @@
 # Stack Consulting AI
 
-> Practical AI automation, custom websites, and 24/7 AI phone agents for small businesses. Independent consulting practice based in Orange County, California.
+> Stack Consulting AI builds AI receptionists, business automation, and websites for small local businesses: HVAC, plumbing, auto repair, med spas, and other trades. Founder-led consulting practice based in San Clemente, Orange County, California; works in person across Southern California and remotely nationwide.
 
-You don't need more AI tools. You need a better stack. Stack Consulting AI designs and deploys AI receptionists, business automation, and conversion-focused websites for small businesses that want systems their team will actually use — not another dashboard to babysit.
+Stack Consulting AI sets up 24/7 AI phone receptionists that answer calls, ask the right questions for the trade, book appointments, hand off to a person when needed, and send the business owner a call report. It also connects the tools a small team already uses (forms, phones, calendars, CRM, email, invoices) and builds fast websites made to turn visitors into calls.
 
-## About
+## Business facts
 
-- Independent AI consulting practice run by Chad McCluskey
-- Based in Orange County, California; serves SoCal in-person and remote nationwide
-- Specialties: AI voice receptionists, n8n/Make/Zapier automation, Next.js websites, managed IT for small business
+- Name: Stack Consulting AI
+- Founder: Chad McCluskey
+- Location: San Clemente, CA 92673 (Orange County)
+- Service area: Orange County and Southern California in person; remote across the United States
+- Phone: (949) 749-0001
+- Email: hello@stackconsultingai.com
+- Book a free 30-minute call: https://stackconsultingai.com/book
+- Website: https://stackconsultingai.com
 
-## Services
+## AI receptionist
 
-- [Services overview](https://stackconsultingai.com/services): full service menu and how engagements work
+- [AI Receptionist](https://stackconsultingai.com/ai-receptionist): 24/7 phone agent that answers, qualifies callers, books appointments, transfers to a human when needed, and emails the transcript
+- [AI Receptionist for Orange County businesses](https://stackconsultingai.com/services/ai-receptionist-orange-county): AI receptionist and answering service for Orange County businesses, with common questions answered
+- [AI Receptionist for HVAC companies](https://stackconsultingai.com/services/ai-receptionist-for-hvac): screens no-heat, no-cool, maintenance, quote, and emergency calls and routes job details to dispatch
+- [AI Receptionist for med spas](https://stackconsultingai.com/services/ai-receptionist-for-medspas): treatment interest, consultation routing, booking windows, and handoff to staff
+- [AI Receptionist for auto repair shops](https://stackconsultingai.com/services/ai-receptionist-for-auto-shops): captures vehicle, symptom, service, and drop-off details before the service advisor calls back
+- [Live demos](https://stackconsultingai.com/demos): call a live AI receptionist demo for HVAC, plumbing, auto repair, med spa, or golf cart shops; plus other working AI demos
+- [Is an AI phone system legal in California?](https://stackconsultingai.com/stack-report/ai-phone-system-california-cipa-compliance): what California's call-recording law (CIPA) and the TCPA require when a business uses an AI voice agent
+
+## Missed calls
+
+- [Missed-Call Calculator](https://stackconsultingai.com/tools/missed-call-calculator): free tool; enter calls going to voicemail and average job value to see what missed calls cost per week, month, and year
+
+## Business automation
+
 - [Business automation](https://stackconsultingai.com/services/business-automation): workflow automation with n8n, Make, Zapier, and custom integrations
-- [Web development](https://stackconsultingai.com/services/web-development): Next.js and Tailwind sites built for SEO and conversion
-- [Ecommerce](https://stackconsultingai.com/services/ecommerce): Shopify and custom storefront builds
-- [Maintenance](https://stackconsultingai.com/services/maintenance): ongoing site care, monitoring, and performance tuning
-- [Guest WiFi](https://stackconsultingai.com/services/guest-wifi): UniFi-based captive portal and guest network setup
+- [Business automation in Orange County](https://stackconsultingai.com/services/business-automation-orange-county): connecting forms, phones, calendars, CRM, email, invoices, and reporting so small teams stop retyping information
+- [Stack AI OS](https://stackconsultingai.com/ai-os): one computer set up with the AI tools and automations a business needs, then kept running; local-private option for law, medical, and finance offices
+- [AI Readiness Audit](https://stackconsultingai.com/ai-readiness-audit): founder-led review of a business's workflows with a prioritized report and fixed-price recommendations
 
-## AI Receptionist
+## Websites
 
-- [AI Receptionist](https://stackconsultingai.com/ai-receptionist): 24/7 phone agent that answers, qualifies, books appointments, transfers humans when needed, and emails you the transcript. Sub-1-second answer time. Live demo callable from the page.
+- [Web development](https://stackconsultingai.com/services/web-development): fast websites built for search and for turning visitors into calls
+- [Sample websites](https://stackconsultingai.com/samples): sample sites for auto repair, plumbing, HVAC, and golf cart shops, each with a live AI receptionist demo
+- [Ecommerce](https://stackconsultingai.com/services/ecommerce): Shopify and custom online stores
+- [Maintenance](https://stackconsultingai.com/services/maintenance): ongoing site care, monitoring, and speed tuning
+- [Website and automation audit, Orange County](https://stackconsultingai.com/services/website-automation-audit-orange-county): review of website, analytics, forms, phone links, booking, and follow-up
+- [Free AI site audit](https://stackconsultingai.com/free-ai-site-audit): free written review of a website, lead capture, phone flow, and automation gaps
+- [Guest WiFi](https://stackconsultingai.com/services/guest-wifi): UniFi guest network and sign-in page setup
+- [All services](https://stackconsultingai.com/services)
 
-## Local — Orange County
+## AI consulting in Orange County
 
-- [Orange County](https://stackconsultingai.com/services/ai-consulting-orange-county): hub page for OC AI consulting
+- [Orange County](https://stackconsultingai.com/services/ai-consulting-orange-county)
 - [Irvine](https://stackconsultingai.com/services/ai-consulting-irvine)
 - [Newport Beach](https://stackconsultingai.com/services/ai-consulting-newport-beach)
 - [Costa Mesa](https://stackconsultingai.com/services/ai-consulting-costa-mesa)
 - [Mission Viejo](https://stackconsultingai.com/services/ai-consulting-mission-viejo)
 - [San Clemente](https://stackconsultingai.com/services/ai-consulting-san-clemente)
 
-## Free tools
-
-- [All tools](https://stackconsultingai.com/tools): tool index
-- [Automation finder](https://stackconsultingai.com/tools/automation-finder): identify automatable workflows in your business
-- [ROI calculator](https://stackconsultingai.com/tools/roi-calculator): estimate return on an automation investment
-- [Cost calculator](https://stackconsultingai.com/tools/cost-calculator): rough project budget estimate
-- [Timeline estimator](https://stackconsultingai.com/tools/timeline-estimator): scope-to-timeline estimator
-- [Speed checker](https://stackconsultingai.com/tools/speed-checker): site performance check
-- [Site audit](https://stackconsultingai.com/tools/site-audit): broader site health audit
-- [SEO audit](https://stackconsultingai.com/tools/seo-audit): on-page SEO check
-- [Tech stack analyzer](https://stackconsultingai.com/tools/tech-stack): detect what a site is built on
-- [Gemini quota tracker](https://stackconsultingai.com/tools/gemini-quota): track Google Gemini API usage
-- [Newsletter generator](https://stackconsultingai.com/tools/newsletter-generator): AI-assisted newsletter drafting
-
-## Demos and portfolio
-
-- [Live demos](https://stackconsultingai.com/demos): try the AI receptionist and other agents live
-- [Portfolio](https://stackconsultingai.com/portfolio): client work and case studies
-
-## Assessment
-
-- [AI Readiness Audit](https://stackconsultingai.com/ai-readiness-audit): free 5-minute assessment that scores where AI can move the needle in your business and returns a written readout
-- [Free AI Site Audit](https://stackconsultingai.com/free-ai-site-audit): free written audit of your website, lead capture, phone flow, and automation gaps — delivered in 48 hours
-
 ## Guides
 
-- [AI Automation for Small Businesses](https://stackconsultingai.com/ai-automation-small-business-guide): practical 2026 guide to AI automation use cases, costs, and tools for 1-20 person businesses
+- [AI Automation for Small Businesses](https://stackconsultingai.com/ai-automation-small-business-guide): 2026 guide to use cases, cost ranges, and tools for 1-20 person businesses
+- [How to start using AI in a small business](https://stackconsultingai.com/stack-report/how-to-start-using-ai-in-small-business)
+- [5 ways small businesses can use AI without replacing staff](https://stackconsultingai.com/stack-report/5-ways-small-businesses-can-use-ai-without-replacing-staff)
+- [Business automation consulting for small businesses](https://stackconsultingai.com/stack-report/business-automation-consulting-small-business)
+- [Google Business Profile video verification checklist (2026)](https://stackconsultingai.com/stack-report/google-business-profile-video-verification-2026)
+- [The Stack Report](https://stackconsultingai.com/stack-report): newsletter on AI and business technology for small business owners
 
-## Newsletter
+## Free tools
 
-- [The Stack Report](https://stackconsultingai.com/stack-report): biweekly newsletter on AI, business technology, and productivity — written for operators who want signal, not hype
+- [All tools](https://stackconsultingai.com/tools)
+- [Automation finder](https://stackconsultingai.com/tools/automation-finder): find workflows in a business that can be automated
+- [ROI calculator](https://stackconsultingai.com/tools/roi-calculator): estimate the return on an automation project
+- [Cost calculator](https://stackconsultingai.com/tools/cost-calculator): rough project budget
+- [Timeline estimator](https://stackconsultingai.com/tools/timeline-estimator): rough project timeline
+- [Speed checker](https://stackconsultingai.com/tools/speed-checker): website speed check
+- [Site audit](https://stackconsultingai.com/tools/site-audit): website health check
+- [SEO audit](https://stackconsultingai.com/tools/seo-audit): on-page search check
+- [Tech stack checker](https://stackconsultingai.com/tools/tech-stack): see what a website is built with
 
 ## Optional
 
