@@ -168,7 +168,7 @@ function buildFaqs(city: string, presenceAnswer: string) {
     },
     {
       q: `What does a typical AI project cost for a ${city} small business?`,
-      a: "AI integrations and automations are usually $2,000\u2013$15,000 depending on scope. AI receptionists start with a free 14-day pilot, then $49\u2013$499 a month with no setup fee. Websites with built-in AI start around $3,000. We publish pricing and quote fixed scopes \u2014 no hourly mystery bills.",
+      a: "AI integrations and automations are usually $2,000\u2013$15,000 depending on scope. AI receptionists start with a free 14-day pilot, then $49\u2013$499 a month with no setup fee. Websites with built-in AI start around $3,000. Want advice before committing to a project? Consulting is $150 an hour, and the first 30-minute call is free. Projects get a fixed quote up front, so there are no open-ended hourly bills.",
     },
     {
       q: "What's the timeline from first call to live system?",
