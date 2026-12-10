@@ -182,7 +182,7 @@ const faqs = [
   },
   {
     q: "What does a typical AI project cost for a small business?",
-    a: "AI integrations and automations are usually $2,000\u2013$15,000 depending on scope. AI receptionists start with a free 14-day pilot, then $49\u2013$499 a month with no setup fee. Websites with built-in AI start around $3,000. We publish pricing and quote fixed scopes \u2014 no hourly mystery bills.",
+    a: "AI integrations and automations are usually $2,000\u2013$15,000 depending on scope. AI receptionists start with a free 14-day pilot, then $49\u2013$499 a month with no setup fee. Websites with built-in AI start around $3,000. Want advice before committing to a project? Consulting is $150 an hour, and the first 30-minute call is free. Projects get a fixed quote up front, so there are no open-ended hourly bills.",
   },
   {
     q: "My business feels too small for AI. Are you still a fit?",
@@ -225,12 +225,25 @@ const serviceJsonLd = {
     "@type": "BusinessAudience",
     audienceType: "Small Business",
   },
-  offers: {
-    "@type": "Offer",
-    description: "Free 30-minute AI assessment for Orange County small businesses.",
-    priceCurrency: "USD",
-    price: "0",
-  },
+  offers: [
+    {
+      "@type": "Offer",
+      description: "Free 30-minute AI assessment for Orange County small businesses.",
+      priceCurrency: "USD",
+      price: "0",
+    },
+    {
+      "@type": "Offer",
+      name: "AI consulting hour",
+      description: "Hourly AI consulting with Chad McCluskey.",
+      priceSpecification: {
+        "@type": "UnitPriceSpecification",
+        price: "150",
+        priceCurrency: "USD",
+        unitCode: "HUR",
+      },
+    },
+  ],
   url: SERVICE_URL,
 };
 
