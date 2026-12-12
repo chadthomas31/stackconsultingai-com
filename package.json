@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "newsletter:preview": "tsx scripts/preview-newsletter-content.ts",
-    "newsletter:generate": "tsx scripts/generate-newsletter-manual.ts"
+    "newsletter:generate": "tsx scripts/generate-newsletter-manual.ts",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.90.0",

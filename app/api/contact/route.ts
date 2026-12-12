@@ -16,6 +16,9 @@ function getClientIp(request: NextRequest): string | null {
   return ip?.trim() || null;
 }
 
+// Options of the "How did you find us?" select in components/ContactForm.tsx.
+const FOUND_US_VALUES = new Set(["google", "ai", "friend", "social", "other"]);
+
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
@@ -44,8 +47,8 @@ export async function POST(request: NextRequest) {
       project_type: projectType,
       message,
       // "How did you find us?" (AEO measurement). ai_query only when they picked an AI.
-      found_us: typeof foundUs === "string" ? foundUs.slice(0, 40) : null,
-      ai_query: typeof aiQuery === "string" && aiQuery ? aiQuery.slice(0, 300) : null
+      found_us: FOUND_US_VALUES.has(foundUs) ? foundUs : null,
+      ai_query: foundUs === "ai" && typeof aiQuery === "string" && aiQuery.trim() ? aiQuery.trim().slice(0, 300) : null
     };
 
     const { data, error } = await supabaseAdmin
