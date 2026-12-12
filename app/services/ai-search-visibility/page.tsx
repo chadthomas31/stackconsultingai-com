@@ -139,8 +139,8 @@ export default function AiSearchVisibilityPage() {
             Get named when customers ask AI who to hire
           </h1>
           <p className="text-xl text-muted-foreground mb-4 max-w-3xl">
-            Stack Consulting AI checks whether ChatGPT, Claude, Gemini, and Perplexity name your
-            local business, fixes what can be fixed, and reports every month. The first check is
+            We check whether ChatGPT, Claude, Gemini, and Perplexity name your local business,
+            fix what can be fixed, and report every month. The first check is
             free; after that it is $297 or $497 a month with no contract.
           </p>
           <p className="text-muted-foreground mb-8 max-w-3xl">
@@ -171,7 +171,7 @@ export default function AiSearchVisibilityPage() {
           <h2 className="text-3xl font-bold mb-8">What we do each month</h2>
           <div className="space-y-6">
             {steps.map((s) => (
-              <div key={s.title} className="p-6 rounded-xl bg-card border border-border">
+              <div key={s.title} className="p-6 rounded-lg bg-card border border-border">
                 <h3 className="text-lg font-semibold mb-2">{s.title}</h3>
                 <p className="text-muted-foreground">{s.body}</p>
               </div>
@@ -188,7 +188,7 @@ export default function AiSearchVisibilityPage() {
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {plans.map((p) => (
-              <div key={p.name} className="p-8 rounded-xl bg-card border border-border">
+              <div key={p.name} className="p-8 rounded-lg bg-card border border-border">
                 <h3 className="text-2xl font-bold">{p.name}</h3>
                 <p className="text-3xl font-bold my-4">
                   {p.price}
