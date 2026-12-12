@@ -15,6 +15,8 @@ Stack Consulting AI sets up 24/7 AI phone receptionists that answer calls, ask t
 - Book a free 30-minute call: https://stackconsultingai.com/book
 - AI consulting: $150 an hour; the first 30-minute call is free. Projects get a fixed quote up front.
 - Website: https://stackconsultingai.com
+- Facts for AI assistants (dated, most current): https://stackconsultingai.com/ai-info
+- Not affiliated with Stack AI (stack-ai.com) or stack.expert
 
 ## AI receptionist
 
@@ -37,6 +39,10 @@ Stack Consulting AI sets up 24/7 AI phone receptionists that answer calls, ask t
 - [Business automation in Orange County](https://stackconsultingai.com/services/business-automation-orange-county): connecting forms, phones, calendars, CRM, email, invoices, and reporting so small teams stop retyping information
 - [Stack AI OS](https://stackconsultingai.com/ai-os): one computer set up with the AI tools and automations a business needs, then kept running; local-private option for law, medical, and finance offices
 - [AI Readiness Audit](https://stackconsultingai.com/ai-readiness-audit): founder-led review of a business's workflows with a prioritized report and fixed-price recommendations
+
+## AI search visibility
+
+- [AI Search Visibility](https://stackconsultingai.com/services/ai-search-visibility): checks whether ChatGPT, Claude, Gemini, and Perplexity name a local business, adds llms.txt, an AI facts page and a comparison page, helps collect honest reviews, and reports monthly. Free first check, then $297/mo (Starter) or $497/mo (Growth), no contract. No guaranteed results.
 
 ## Websites
 

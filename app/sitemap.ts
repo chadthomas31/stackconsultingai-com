@@ -49,6 +49,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/services/ai-receptionist-for-auto-shops`, lastModified: new Date('2026-06-23'), changeFrequency: 'monthly', priority: 0.82 },
     { url: `${baseUrl}/services/business-automation-orange-county`, lastModified: new Date('2026-06-23'), changeFrequency: 'monthly', priority: 0.82 },
     { url: `${baseUrl}/services/website-automation-audit-orange-county`, lastModified: new Date('2026-06-23'), changeFrequency: 'monthly', priority: 0.82 },
+    { url: `${baseUrl}/services/ai-search-visibility`, lastModified: new Date('2026-12-12'), changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${baseUrl}/ai-info`, lastModified: new Date('2026-12-12'), changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/stack-report`, lastModified: new Date('2026-06-12'), changeFrequency: 'weekly', priority: 0.95 },
   ]
 
