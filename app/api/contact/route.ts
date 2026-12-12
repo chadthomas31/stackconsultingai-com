@@ -20,7 +20,7 @@ export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
 
-    const { name, email, phone, projectType, message } = body ?? {};
+    const { name, email, phone, projectType, message, foundUs, aiQuery } = body ?? {};
 
     if (!name || !email || !projectType || !message) {
       return NextResponse.json(
@@ -42,7 +42,10 @@ export async function POST(request: NextRequest) {
     const toolData = {
       name,
       project_type: projectType,
-      message
+      message,
+      // "How did you find us?" (AEO measurement). ai_query only when they picked an AI.
+      found_us: typeof foundUs === "string" ? foundUs.slice(0, 40) : null,
+      ai_query: typeof aiQuery === "string" && aiQuery ? aiQuery.slice(0, 300) : null
     };
 
     const { data, error } = await supabaseAdmin

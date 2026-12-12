@@ -10,7 +10,9 @@ export default function ContactForm() {
     email: "",
     phone: "",
     projectType: "",
-    message: ""
+    message: "",
+    foundUs: "",
+    aiQuery: ""
   });
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errorMessage, setErrorMessage] = useState("");
@@ -30,7 +32,9 @@ export default function ContactForm() {
           email: formData.email,
           phone: formData.phone,
           projectType: formData.projectType,
-          message: formData.message
+          message: formData.message,
+          foundUs: formData.foundUs,
+          aiQuery: formData.foundUs === "ai" ? formData.aiQuery : ""
         })
       });
 
@@ -46,6 +50,7 @@ export default function ContactForm() {
       trackConversionEvent("generate_lead", {
         lead_source: "contact_form",
         lead_project_type: formData.projectType,
+        lead_found_us: formData.foundUs || "not_answered",
       });
     } catch (error) {
       setStatus("error");
@@ -119,7 +124,7 @@ export default function ContactForm() {
             <button
               onClick={() => {
                 setStatus("idle");
-                setFormData({ name: "", email: "", phone: "", projectType: "", message: "" });
+                setFormData({ name: "", email: "", phone: "", projectType: "", message: "", foundUs: "", aiQuery: "" });
               }}
               className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
             >
@@ -199,6 +204,7 @@ export default function ContactForm() {
               >
                 <option value="">Select a service</option>
                 <option value="free-ai-pilot">Free AI Pilot</option>
+                <option value="ai-search-visibility">AI Search Visibility</option>
                 <option value="web-development">Web Development</option>
                 <option value="automation">Business Automation</option>
                 <option value="ecommerce">E-commerce</option>
@@ -223,6 +229,46 @@ export default function ContactForm() {
               className="w-full px-4 py-3 rounded-lg bg-card border border-border focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all resize-none"
               placeholder="Tell us what AI should fix in your business. Missed calls, slow follow-up, admin work, scheduling, customer messages..."
             />
+          </div>
+
+          {/* How did you find us? */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label htmlFor="foundUs" className="block text-sm font-medium mb-2">
+                How did you find us?
+              </label>
+              <select
+                id="foundUs"
+                name="foundUs"
+                value={formData.foundUs}
+                onChange={handleChange}
+                className="w-full px-4 py-3 rounded-lg bg-card border border-border focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all"
+              >
+                <option value="">Choose one (optional)</option>
+                <option value="google">Google</option>
+                <option value="ai">An AI like ChatGPT or Claude</option>
+                <option value="friend">A friend or referral</option>
+                <option value="social">Social media</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            {formData.foundUs === "ai" && (
+              <div>
+                <label htmlFor="aiQuery" className="block text-sm font-medium mb-2">
+                  What did you type, and which AI?
+                </label>
+                <input
+                  type="text"
+                  id="aiQuery"
+                  name="aiQuery"
+                  value={formData.aiQuery}
+                  onChange={handleChange}
+                  maxLength={300}
+                  className="w-full px-4 py-3 rounded-lg bg-card border border-border focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all"
+                  placeholder='e.g. ChatGPT: "AI receptionist for HVAC"'
+                />
+              </div>
+            )}
           </div>
 
           {/* Status Messages */}

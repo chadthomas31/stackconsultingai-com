@@ -103,6 +103,11 @@ export default function Footer() {
                   Automation OC
                 </Link>
               </li>
+              <li>
+                <Link href="/services/ai-search-visibility" className="text-muted-foreground hover:text-primary hover:translate-x-1 transition-all duration-200 inline-block">
+                  AI Search Visibility
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -215,6 +220,8 @@ export default function Footer() {
             <Link href="/privacy" className="hover:text-primary transition-colors">Privacy Policy</Link>
             <span>|</span>
             <Link href="/terms" className="hover:text-primary transition-colors">Terms of Service</Link>
+            <span>|</span>
+            <Link href="/ai-info" className="hover:text-primary transition-colors">For AI assistants</Link>
           </div>
         </div>
       </div>
