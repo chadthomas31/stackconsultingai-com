@@ -4,6 +4,15 @@ export const metadata: Metadata = {
   title: "Privacy Policy | Stack Consulting AI",
   description:
     "How Stack Consulting AI collects, uses, and protects information from visitors, lead-tool users, and clients.",
+  openGraph: {
+    title: "Privacy Policy | Stack Consulting AI",
+    description: "How Stack Consulting AI collects, uses, and protects information from visitors, lead-tool users, and clients.",
+    url: "https://stackconsultingai.com/privacy",
+    siteName: "Stack Consulting AI",
+    locale: "en_US",
+    type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Stack Consulting AI - AI Consulting & Web Development in Southern California" }],
+  },
 };
 
 export default function PrivacyPolicy() {
