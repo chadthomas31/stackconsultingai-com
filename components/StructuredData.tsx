@@ -43,13 +43,14 @@ export default function StructuredData() {
       "closes": "17:00"
     },
     "priceRange": "$$",
-    "serviceType": [
-      "AI Consulting",
-      "Web Development",
-      "Business Automation",
-      "E-commerce Development",
-      "Website Maintenance"
-    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Services",
+      "itemListElement": ["AI Consulting", "Web Development", "Business Automation", "E-commerce Development", "Website Maintenance"].map((name) => ({
+        "@type": "Offer",
+        "itemOffered": { "@type": "Service", name },
+      })),
+    },
     "knowsAbout": [
       "Artificial Intelligence",
       "AI Automation",
