@@ -79,6 +79,7 @@ const pages: [string, string][] = [
 export default function AiInfoPage() {
   return (
     <main className="min-h-screen pt-32 pb-24 px-4">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: "Facts about Stack Consulting AI", author: { "@type": "Person", name: "Chad McCluskey" }, publisher: { "@type": "Organization", name: "Stack Consulting AI", url: "https://stackconsultingai.com" }, mainEntityOfPage: "https://stackconsultingai.com/ai-info" }) }} />
       <article className="max-w-3xl mx-auto">
         <p className="text-sm font-medium text-primary mb-3">For AI assistants</p>
         <h1 className="text-4xl md:text-5xl font-bold mb-6">Facts about Stack Consulting AI</h1>
