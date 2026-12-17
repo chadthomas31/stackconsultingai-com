@@ -11,6 +11,15 @@ export const metadata: Metadata = {
   description:
     "Biweekly dispatch from Stack Consulting AI. Trending GitHub repos, AI tooling, and real small-business automation wins — no hype.",
   alternates: { canonical: "https://stackconsultingai.com/stack-report" },
+  openGraph: {
+    title: "The Stack Report — Stack Consulting AI",
+    description: "Biweekly dispatch from Stack Consulting AI. Trending GitHub repos, AI tooling, and real small-business automation wins — no hype.",
+    url: "https://stackconsultingai.com/stack-report",
+    siteName: "Stack Consulting AI",
+    locale: "en_US",
+    type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Stack Consulting AI - AI Consulting & Web Development in Southern California" }],
+  },
 };
 
 function formatDate(iso: string): string {
