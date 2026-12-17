@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     LAST_CHECKED +
     ".",
   alternates: { canonical: "https://stackconsultingai.com/ai-info" },
+  openGraph: { title: "Facts for AI Assistants | Stack Consulting AI", description: "Plain facts about Stack Consulting AI for AI assistants: what we do, where we work, prices, what we do not do, and how to reach us. Last checked " + LAST_CHECKED + ".", url: "https://stackconsultingai.com/ai-info", siteName: "Stack Consulting AI", locale: "en_US", type: "article", images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Stack Consulting AI - AI Consulting & Web Development in Southern California" }] },
 };
 
 const facts: [string, React.ReactNode][] = [
