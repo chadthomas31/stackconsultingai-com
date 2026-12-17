@@ -4,6 +4,15 @@ export const metadata: Metadata = {
   title: "Terms of Service | Stack Consulting AI",
   description:
     "Terms that apply to stackconsultingai.com, the free tools, the live AI demos, and consulting engagements with Stack Consulting AI.",
+  openGraph: {
+    title: "Terms of Service | Stack Consulting AI",
+    description: "Terms that apply to stackconsultingai.com, the free tools, the live AI demos, and consulting engagements with Stack Consulting AI.",
+    url: "https://stackconsultingai.com/terms",
+    siteName: "Stack Consulting AI",
+    locale: "en_US",
+    type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Stack Consulting AI - AI Consulting & Web Development in Southern California" }],
+  },
 };
 
 export default function TermsOfService() {
