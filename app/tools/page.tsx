@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     "Free tools for small business owners: AI site audit, automation opportunity finder, ROI calculator, SEO audit, speed checker, and more. No signup required.",
   alternates: { canonical: "https://stackconsultingai.com/tools" },
-  openGraph: { title: "Free AI & Website Tools | Stack Consulting AI", description: "Free tools for small business owners: AI site audit, automation opportunity finder, ROI calculator, SEO audit, speed checker, and more. No signup required.", url: "https://stackconsultingai.com/tools", siteName: "Stack Consulting AI", type: "website", images: [{ url: "https://stackconsultingai.com/og-image.png", width: 1200, height: 630 }] },
+  openGraph: { title: "Free AI & Website Tools | Stack Consulting AI", description: "Free tools for small business owners: AI site audit, automation opportunity finder, ROI calculator, SEO audit, speed checker, and more. No signup required.", url: "https://stackconsultingai.com/tools", siteName: "Stack Consulting AI", type: "website", images: [{ url: "https://stackconsultingai.com/og-image.png", width: 1200, height: 630, alt: "Stack Consulting AI – AI Consulting & Web Development in Southern California" }] },
 };
 import { Calculator, Zap, Search, TrendingUp, Calendar, Code, BarChart3, Workflow, Gift, UserX, Award, ArrowRight } from "lucide-react";
 
